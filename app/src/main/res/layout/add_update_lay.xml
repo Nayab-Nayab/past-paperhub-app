@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="350dp"
+    android:layout_height="match_parent"
+    android:paddingLeft="21dp"
+    android:paddingRight="21dp"
+    android:paddingBottom="11dp"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Subject"
+        android:textSize="30sp"
+        android:id="@+id/txtTitle"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_margin="21dp"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="11dp"
+        android:id="@+id/edtName"
+        android:hint="Enter Subject name"
+        android:inputType="text"
+        android:padding="11dp"/>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add"
+        android:id="@+id/btnAction"
+        android:layout_marginTop="11dp"
+        android:textColor="@color/black"
+        android:layout_gravity="end"/>
+
+
+
+</LinearLayout>
