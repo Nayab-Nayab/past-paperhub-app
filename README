@@ -1,0 +1,22 @@
+# MADProject - Android Application
+
+## Project Overview
+MADProject is an Android application demonstrating core assignment features, including theme management, menu-based navigation, PDF listing, and integration with API and WebView concepts (via separate mini projects).
+
+
+## Project Title
+
+- **Past Paper Hub**
+
+
+## Features Implemented
+- **Theme Management**: Light and Dark themes implemented using Options Menu. Custom colors are applied via XML.
+- **Menu Navigation**: Options menu in Subject and Years activities to switch themes.
+- **PDF Storage & Listing**: PDFs stored locally and listed per subject/year. (Click-to-open not yet functional.)
+- **RecyclerView**: Scrollable list of posts fetched from a public API (JSONPlaceholder).
+
+## Notes
+- Login, Sign-up, Forgot Password, and Reset Password are handled in a separate project (`Android_Base_Project`).
+- API fetching and WebView functionality are handled in a separate mini project (`MiniProject`).
+- MADProject focuses on theme, menu navigation, and PDF listing.
+- App works offline using SQLite for stored data.
